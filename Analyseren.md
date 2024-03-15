@@ -1,6 +1,4 @@
 # Debriefing
-OBA Debriefing
-
 Teamleden: Akiko, Abeer, Alisa, Daan, Jesse en Tom, Rutger
 
 
