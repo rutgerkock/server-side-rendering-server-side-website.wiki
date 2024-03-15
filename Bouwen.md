@@ -22,8 +22,7 @@ app.get('/detail/:id', function(request, response){
 ```
 
 # Partials
-![image](https://github.com/rutgerkock/server-side-rendering-server-side-website/assets/114153177/608306d6-c58e-4ea5-8c33-327ad17f1e4f)
-Ik heb tijdens dit project gewerkt met een partials mapje, dit heb ik gebruikt om componenten in te bewaren die ik kan hergebruiken. Op mijn 'main_page' gebruik ik verschillende keren een caroussel component, dat ik een enkele keer heb gebouwd. Ik heb dit als EJS template omgebouwd en vervolgens in mijn main bestand opgeroepen door middel van een ``` <%- include('./partials/section.ejs' ```. Ik heb de data in het onderbestaande bestand voor de verschillende secties als volgt ingevuld:
+<img width="259" alt="Screenshot 2024-03-15 at 08 47 22" src="https://github.com/rutgerkock/server-side-rendering-server-side-website/assets/114153177/c5cfe536-1d11-4aba-9620-e930a15cd29a">Ik heb tijdens dit project gewerkt met een partials mapje, dit heb ik gebruikt om componenten in te bewaren die ik kan hergebruiken. Op mijn 'main_page' gebruik ik verschillende keren een caroussel component, dat ik een enkele keer heb gebouwd. Ik heb dit als EJS template omgebouwd en vervolgens in mijn main bestand opgeroepen door middel van een ``` <%- include('./partials/section.ejs' ```. Ik heb de data in het onderbestaande bestand voor de verschillende secties als volgt ingevuld:
 
 ```ejs
 <section class="main_sections">
