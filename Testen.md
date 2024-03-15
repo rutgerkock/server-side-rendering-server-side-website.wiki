@@ -1,4 +1,6 @@
 # Lighthouse
+Ik heb niet gedacht aan alt tags, verder zijn er geen problemen, behalve het gebruik van een emoji.
+<img width="1512" alt="Screenshot 2024-03-15 at 09 09 34" src="https://github.com/rutgerkock/server-side-rendering-server-side-website/assets/114153177/a8c78b84-ef6f-42b0-b4fa-6c6fc5fb798a">
 
 
 # Sprint review 14/03
