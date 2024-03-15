@@ -121,3 +121,8 @@ _Is er een koppeling naar een ander systeem? Is het onderdeel van een grote camp
 > Nee, er is geen koppeling naar een ander systeem.
 
 
+
+# Sitemap/pagina's
+![image](https://github.com/rutgerkock/server-side-rendering-server-side-website/assets/114153177/e7ca3ac7-7a0f-4215-ab94-efa03168c1fb)
+![image](https://github.com/rutgerkock/server-side-rendering-server-side-website/assets/114153177/c09e1a46-8ae9-4de2-9621-609fd00e2544)
+
