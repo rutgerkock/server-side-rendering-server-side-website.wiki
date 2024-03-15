@@ -8,3 +8,4 @@ We hebben ter inspiratie een [voorbeeld pagina](https://mijn-oba-rc.netlify.app/
 
 Ik heb voor nu die pagina bijna volledig nagemaakt, komende sprint wil ik verder werken aan de pagin's die hier ontbreken (Zie sitemap bij analyseren).
 
+![image](https://github.com/rutgerkock/server-side-rendering-server-side-website/assets/114153177/26cd2fb7-4158-4906-9c54-2f45792ba0c3)
